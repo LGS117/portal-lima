@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Educacional SENAI | Login </title>
+
+    <link rel="stylesheet" href="index.css">
+
+</head>
+
+<body>
+    <!-- Imagens de Fundo: Metade esquerda e Metade direita -->
+    <div class="fundo fundo-esquerda"></div>
+    <div class="fundo fundo-direita"></div>
+
+    <!-- Conteúdo Central -->
+    <main class="Login">
+        <h1>BEM VINDO AO</h1>
+        <img class="Logo" src="./imgs/logo-portal-senai-2.jpg" alt="Portal Educacional SESI SENAI">
+        <h2>FAÇA SEU LOGIN E CONHEÇA AS NOVIDADES</h2>
+
+        <form> <!-- action="", ação de um evento no formulário (API, JS...) -->
+            <input type="text" placeholder="___.___.___-__"> <!-- add atributo form e HTML semantico -->
+            <input type="password" placeholder="•••••••••••"> <!-- &bull gera um ponto na tela -->
+            <button type="submit"> Entrar </button>
+        </form>
+
+        <p class="links">
+            Não tenho acesso. <a href="#">O que fazer?</a>
+        </p>
+        <a href="#">Esqueci minha senha.</a>
+
+        <!-- Link que abre o popup -->
+        <a class="video" href="#popup">Video de explicação</a>
+
+        <!-- Popup -->
+        <div class="popup" id="popup">
+            <a href="#" class="fundo-fechar"></a>
+            <div class="popup-conteudo">
+                <a href="#" class="fechar">&times;</a>
+                
+                <h2>Conheça o portal</h2>
+                <p>Assista o video antes de fazer o login</p>
+
+                <iframe width="550" height="315" src="https://www.youtube.com/embed/pbnaDhTSepA?si=KwXtGmpmRrSnXPuA" title="YouTube video player" frameborder="0" allow="accelerometer; muted; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+    </main>
+
+
+</body>
+
+</html>
